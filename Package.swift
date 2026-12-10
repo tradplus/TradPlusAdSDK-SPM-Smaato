@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.19.0")
+            .exact("15.20.0")
         ),
         .package(
             url: "https://github.com/vervegroup/Smaato-ios-sdk-standalone.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPSmaatoAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Smaato/releases/download/15.19.0/TPSmaatoAdapter-15.19.0.xcframework.zip",
-            checksum: "f28f57031956aa02f0f514d0905a9d0ac32affd5e1d079121624e971819ee8d6"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Smaato/releases/download/15.20.0/TPSmaatoAdapter-15.20.0.xcframework.zip",
+            checksum: "7d09de437b5e67385086326e3c05fa4fead4f1a2059fce938ade8c8b74a5716e"
         ),
     ]
 )
